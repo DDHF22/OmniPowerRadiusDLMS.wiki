@@ -30,7 +30,7 @@ Alternatively you can use a TTL2USB or TTL2RS232 converter to get a comport to c
 
 Assuming you have the meter hooked up on COM3 and the encryption keys above you just run 
 
-    OmniPowerRadiusDLMS -v0 -cCOM3 -a AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA -e EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE 
+    OmniPowerRadiusDLMS -cCOM3 -a AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA -e EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE 
 
 and you will receive output like
 
@@ -107,4 +107,6 @@ if you add the parameter -r you will get the raw DLMS output like (note that val
     '1.1.41.8.0.255' = '374332'
     '1.1.61.8.0.255' = '376974'
     PACKET END
+
+When running the code you may get an error that .NET Core is not available in which case you need to install it first.
 
