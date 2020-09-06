@@ -70,7 +70,7 @@ and you will receive output like
     '1.1.61.8.0.255', 'Actual energy A14 L3', 'A14 L3' = '3769750' 'Wh'
     PACKET END
 
-if you add the parameter -r you will get the raw DLMS output like (note that values are scaled funny so e.g. the value received from 1.1.31.7.0.255 (I L1) should be understood as val*10mA. also there are no units in the raw format. This has been taken care of in the formatted output above.
+if you add the parameter -r you will get the raw DLMS output like (note that values are scaled funny so e.g. the value received from 1.1.31.7.0.255 (I L1) should be understood as val*10mA. also there are no units in the raw format. This has been taken care of in the formatted output above).
 
     2020-09-02T23:05:55.3468514Z ENCRYPTED PACKET RECEIVED 2020-09-03 (04) 01:05:50.00 ???? 128 00000000
     '1.1.0.2.129.255' = 'Kamstrup_V0001'
